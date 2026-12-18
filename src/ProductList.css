@@ -250,3 +250,25 @@ body {
         text-align: center; /* Align text to the center */
       }
   }
+/* Paradise Nursery additions */
+.product-description {
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.product-cost {
+    color: #e74c3c;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-button.added-to-cart,
+.product-button:disabled {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+.plantname_heading {
+    margin-top: 30px;
+}
